@@ -1,8 +1,8 @@
 {
-  "id": "FACT-17",
-  "key": "market.language",
-  "value": "English-first",
-  "status": "proposed",
+  "id": "FACT-014",
+  "key": "business.objective",
+  "value": "Build a high-growth global company",
+  "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
