@@ -1,0 +1,15 @@
+{
+  "id": "FACT-018",
+  "key": "business.positioning",
+  "value": "Career transition as initial commercial positioning (beachhead under review); independent engineering mastery as foundation; career ecosystem as long-term ambition",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
+  },
+  "history": []
+}

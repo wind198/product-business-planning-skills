@@ -1,0 +1,15 @@
+{
+  "id": "FACT-016",
+  "key": "product.mission",
+  "value": "Make the ability to engineer the physical world as accessible as the ability to write software",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
+  },
+  "history": []
+}

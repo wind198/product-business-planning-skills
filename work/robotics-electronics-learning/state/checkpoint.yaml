@@ -1,12 +1,17 @@
 {
-  "current_focus": "market_validation",
+  "current_focus": "world_evolution_and_venture_thesis",
   "completed": [
     "product_direction_approved",
     "idea_brief_drafted",
     "problem_hypotheses_drafted",
     "segment_candidates_proposed",
     "value_proposition_proposed",
-    "validation_experiments_proposed"
+    "validation_experiments_proposed",
+    "global_market_selected",
+    "high_growth_objective_selected",
+    "broad_audience_approved",
+    "thesis_driven_planning_approved",
+    "world_and_venture_thesis_drafted"
   ],
   "known_keys": [
     "product.domain",
@@ -21,18 +26,25 @@
     "product.mvp_scope",
     "product.curriculum",
     "product.assessment",
-    "technology.candidates"
+    "technology.candidates",
+    "business.objective",
+    "business.planning_approach",
+    "product.mission",
+    "market.language",
+    "business.positioning",
+    "validation.reddit_signal"
   ],
   "open_questions": [
-    "Select initial audience",
-    "Select initial geography and language",
-    "Select business objective"
+    "Select initial beachhead after thesis research",
+    "Confirm language",
+    "Select first learning outcome and pilot",
+    "Define business model and funding"
   ],
   "next_actions": [
-    "resolve_initial_segment_geography_and_business_objective",
-    "verify_competitor_evidence",
-    "validate_problem_hypotheses",
-    "define_mvp_after_review"
+    "research_world_evolution_and_counterevidence",
+    "review_venture_thesis_and_structural_bottlenecks",
+    "compare_initial_wedges",
+    "define_and_validate_first_learning_loop"
   ],
   "last_source_revision": "4cbcf7638aa7335ec789cecf39ebd3d92d8227fd"
 }

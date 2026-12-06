@@ -1,0 +1,15 @@
+{
+  "id": "FACT-017",
+  "key": "market.language",
+  "value": "English-first",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
+  },
+  "history": []
+}
