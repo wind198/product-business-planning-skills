@@ -1,0 +1,31 @@
+{
+  "id": "DEC-002",
+  "title": "Adopt thesis-driven venture planning and strategic backcasting",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Survey-led market entry",
+      "tradeoffs": "Useful for current demand, but may miss emerging structural opportunities"
+    },
+    {
+      "name": "Thesis-driven venture planning",
+      "tradeoffs": "Requires explicit uncertainty, counterevidence and real-world validation milestones"
+    }
+  ],
+  "preferred": "Thesis-driven venture planning",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-06-venture-thesis.md"
+  ],
+  "affected_ids": [
+    "FACT-003",
+    "FACT-007",
+    "FACT-008",
+    "FACT-14",
+    "FACT-15",
+    "FACT-16",
+    "FACT-17",
+    "FACT-18",
+    "FACT-19"
+  ]
+}

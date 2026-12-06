@@ -1,0 +1,15 @@
+{
+  "id": "FACT-15",
+  "key": "business.planning_approach",
+  "value": "Thesis-driven venture building, first-principles world evolution and strategic backcasting; validate through milestones, usage and commercial traction",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
+  },
+  "history": []
+}

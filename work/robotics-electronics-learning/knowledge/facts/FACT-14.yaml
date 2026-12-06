@@ -1,0 +1,15 @@
+{
+  "id": "FACT-14",
+  "key": "business.objective",
+  "value": "Build a high-growth global company",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
+  },
+  "history": []
+}

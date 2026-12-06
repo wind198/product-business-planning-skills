@@ -1,15 +1,24 @@
 {
   "id": "FACT-003",
   "key": "product.audience",
-  "value": "Learners without relevant technical backgrounds, including people from other disciplines",
+  "value": "Broad engineering education for learners of different ages and backgrounds, including younger learners",
   "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
     "type": "user",
-    "ref": "history/2026-11-27-discovery.md"
+    "ref": "history/2026-12-06-venture-thesis.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Learners without relevant technical backgrounds, including people from other disciplines",
+      "source": {
+        "type": "user",
+        "ref": "history/2026-11-27-discovery.md"
+      }
+    }
+  ]
 }

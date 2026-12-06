@@ -1,15 +1,24 @@
 {
   "id": "FACT-007",
   "key": "market.initial_segment",
-  "value": "Software developers transitioning to embedded systems and robotics",
+  "value": "Laid-off software engineers transitioning to embedded systems and robotics — originally selected, now challenged by founder-reported Reddit feedback; beachhead under review",
   "status": "proposed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
-    "type": "discussion",
-    "ref": "history/2026-11-27-discovery.md"
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Software developers transitioning to embedded systems and robotics",
+      "source": {
+        "type": "discussion",
+        "ref": "history/2026-11-27-discovery.md"
+      }
+    }
+  ]
 }

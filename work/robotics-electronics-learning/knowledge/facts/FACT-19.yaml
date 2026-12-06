@@ -1,0 +1,15 @@
+{
+  "id": "FACT-19",
+  "key": "validation.reddit_signal",
+  "value": "Founder reports few software developers surveyed want to switch; raw data and sample unavailable; not generalizable",
+  "status": "observed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-06-venture-thesis.md"
+  },
+  "history": []
+}

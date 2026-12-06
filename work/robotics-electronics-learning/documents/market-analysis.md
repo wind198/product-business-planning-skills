@@ -40,3 +40,6 @@ Learn to build electronic and robotic systems without an electronics degree or e
 | Team | Curriculum can be sustainably produced |
 
 Proposed experiments (no results): landing page with 10% qualified visitor waitlist conversion; five lessons with 20 beginners and 70% independent final assignment completion; optional paid pilot with 20% participant purchase. Thresholds are proposals, not benchmarks. Define recruitment, measurement windows, baseline and failure criteria before execution.
+
+## Discovery update — 2026-12-06
+Founder-reported Reddit feedback challenges the career-transition beachhead. Raw data and sample not supplied; no population inference. Initial segment priorities above are historical hypotheses, not current selections. Research the [world evolution thesis](world-evolution-thesis.md) and compare motivated learner segments before selecting a wedge.

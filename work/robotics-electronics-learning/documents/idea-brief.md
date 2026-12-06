@@ -19,3 +19,6 @@ See discovery hypotheses and experiments in market-analysis.md. Curriculum quali
 
 ## Next decision
 Initial audience, geography/language, business objective. All detailed scope and technical selections remain proposed.
+
+## Strategic update — 2026-12-06
+Global, high-growth, broad engineering education including younger learners; mission and planning approach in [venture thesis](venture-thesis.md). Earlier next-decision section is historical; current checkpoint governs. Career-transition beachhead is under review.
