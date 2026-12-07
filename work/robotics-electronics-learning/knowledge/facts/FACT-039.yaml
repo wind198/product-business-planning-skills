@@ -1,0 +1,15 @@
+{
+  "id": "FACT-039",
+  "key": "product.poc_structure",
+  "value": "Engineering Runtime PoC then Educational Authoring PoC, one shared project model; code-first SDK and AI author assistance, defer visual editor and learner AI tutor",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-pilot-and-handoff.md"
+  },
+  "history": []
+}

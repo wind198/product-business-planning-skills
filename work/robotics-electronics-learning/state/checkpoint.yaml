@@ -1,5 +1,5 @@
 {
-  "current_focus": "bounded_electronics_workspace_pilot_definition",
+  "current_focus": "engineering_runtime_poc_specification",
   "completed": [
     "product_direction_approved",
     "idea_brief_drafted",
@@ -23,7 +23,12 @@
     "operational_fidelity_and_project_continuity_accepted",
     "simulation_technology_candidates_recorded",
     "interactive_3d_and_asset_reuse_accepted",
-    "open_source_3d_research_synthesized"
+    "open_source_3d_research_synthesized",
+    "bounded_pilot_direction_accepted",
+    "progressive_curriculum_direction_accepted",
+    "runtime_and_authoring_poc_split_accepted",
+    "pilot_milestones_and_candidate_thresholds_recorded",
+    "next_session_handoff_prepared"
   ],
   "known_keys": [
     "product.domain",
@@ -62,22 +67,31 @@
     "technology.browser_execution",
     "technology.workspace_candidates",
     "product.pilot_candidate",
-    "market.wedge_candidate"
+    "market.wedge_candidate",
+    "product.pilot_curriculum",
+    "product.poc_structure",
+    "validation.pilot_method",
+    "validation.pilot_thresholds"
   ],
   "open_questions": [
-    "Select initial learner and learning outcome; practical prototyping wedge proposed",
-    "Choose RC or motor-control pilot and safe physical build scope",
-    "Validate candidate engines, shared representation and 3D assets including versions/licenses",
-    "Define author onboarding, review and licensing policy",
-    "Define author compensation, learner pricing, funding and unit economics",
+    "Select first runtime PoC experiment: LED/resistor or RC",
+    "Specify shared circuit model, interactive 3D device contract and solver integration",
+    "Validate engine/asset versions and licensing",
+    "Define reference hardware, physical test conditions and acceptance thresholds",
+    "Select initial learner/customer segment and pilot cohort",
+    "Define author onboarding, review, compensation and licensing",
+    "Define learner pricing, funding and unit economics",
     "Confirm language"
   ],
   "next_actions": [
-    "define_bounded_executable_lesson_and_physical_transfer_pilot",
+    "draft_engineering_runtime_poc_specification",
+    "review_runtime_specification_and_select_bounded_experiment",
     "evaluate_engine_shared_model_and_3d_asset_integration_in_spike",
+    "draft_educational_authoring_poc_specification",
+    "validate_end_to_end_learning_physical_transfer_and_second_author",
     "benchmark_competitor_workflows_and_physical_transfer",
     "evaluate_authoring_economics_and_governance",
     "review_initial_wedge_and_mvp"
   ],
-  "last_source_revision": "52d6fc4a5015d765275d3ec76b22faeebb8fc592"
+  "last_source_revision": "33c92418124a5ab608470a0451b3bfda2fdeb9ac"
 }

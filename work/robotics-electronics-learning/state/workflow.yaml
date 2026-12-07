@@ -1,11 +1,11 @@
 {
   "workflow": "idea-to-mvp",
-  "phase": "product_pilot_definition",
+  "phase": "engineering_runtime_poc_specification",
   "status": "in_progress",
   "active_tasks": [
-    "bounded_executable_lesson_definition",
-    "simulation_3d_feasibility_spike",
-    "community_authoring_strategy"
+    "engineering_runtime_poc_specification",
+    "first_experiment_selection",
+    "simulation_3d_feasibility_planning"
   ],
   "blocked_by": [],
   "needs_review": [
@@ -22,7 +22,10 @@
     "shared_project_representation",
     "3d_asset_licensing",
     "client_performance",
-    "pilot_success_thresholds"
+    "pilot_success_thresholds",
+    "runtime_poc_specification",
+    "educational_authoring_poc_specification",
+    "independent_author_validation"
   ],
-  "next_action": "define_bounded_executable_lesson_and_physical_transfer_pilot"
+  "next_action": "draft_engineering_runtime_poc_specification"
 }

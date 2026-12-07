@@ -15,3 +15,6 @@ Measure time-to-publish, reviewer effort, component reuse, reproducibility and c
 
 ## Engineering asset contribution — 2026-12-08
 Community contributors may reuse or generate CAD/3D assets, attach terminals, controls and simulation behavior, and provide educational metadata and verification evidence. AI assists conversion and implementation; human review and asset-level licensing remain mandatory. See [3D engineering investigation](../investigations/open-source-3d-engineering.md).
+
+## Pilot authoring validation — 2026-12-08
+Code-first minimal SDK, AI assistance for human authors, independent second author creates a new lesson without changing platform core. Full visual author editor and learner AI tutor deferred. Authoring PoC follows runtime specification.

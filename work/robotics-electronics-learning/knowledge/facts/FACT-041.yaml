@@ -1,0 +1,15 @@
+{
+  "id": "FACT-041",
+  "key": "validation.pilot_thresholds",
+  "value": "Candidate targets: ideal circuit calculations within 1%; independent physical build success >=80%; new lessons without core changes; component reuse in three labs; desktop >=30 FPS on defined hardware; basic client-side execution; all published assets with source/license. Refine before validation; no results.",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-pilot-and-handoff.md"
+  },
+  "history": []
+}
