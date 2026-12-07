@@ -1,0 +1,15 @@
+{
+  "id": "FACT-036",
+  "key": "technology.browser_execution",
+  "value": "Prefer browser-side simulation where feasible to reduce marginal compute costs; benchmark accuracy and device performance",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

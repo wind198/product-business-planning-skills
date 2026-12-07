@@ -8,3 +8,6 @@ Success measures to validate: independent task completion, learning gains, reten
 
 ## Candidate first slice — 2026-12-08
 Proposed single electronics executable lesson, authoring/review loop, simulation measurement and functional assignment, then bounded low-voltage real-device build and measurement comparison. Select exact learning outcome, engine, component and success thresholds after feasibility research. Earlier counts remain exploratory; no MVP approval.
+
+## Candidate interactive workspace experiment
+Proposed bounded electronics module, RC integration spike or transistor-based DC motor control lesson; synchronized schematic/3D/instruments, mature solver, reusable device assets, human-authored lesson and physical measurement comparison. Practical prototyping supported by minimal authoring is a candidate wedge; exact learner, module, devices, engine, cost and acceptance thresholds remain open. See [workspace strategy](interactive-engineering-workspace.md).

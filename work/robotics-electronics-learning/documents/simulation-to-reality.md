@@ -21,3 +21,6 @@ Learn → experiment → design with real parts → validate within model limits
 
 ## Validation
 Compare simulation-only versus simulation-to-physical learning on independent completion, debugging time, safety and measured/predicted behavior. Define baselines, component constraints, tolerance and acceptable error before experiments. Verify education value, authoring cost and maintenance burden. No pilot results yet.
+
+## Operational fidelity and 3D update
+PD-12–21 accepted: prioritize independent physical implementation, shared project model, reusable multi-representation devices and synchronized 2D/3D/analytical views. Use 3D where it helps assembly and operation; render independently of numerical behavior. See [workspace strategy](interactive-engineering-workspace.md). Detailed fidelity thresholds and pilot remain proposed.

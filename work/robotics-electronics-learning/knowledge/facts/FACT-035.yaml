@@ -1,0 +1,15 @@
+{
+  "id": "FACT-035",
+  "key": "technology.project_format",
+  "value": "Evaluate Circuit JSON/tscircuit and KiCad interoperability before defining proprietary circuit representation; selection requires round-trip and fidelity tests",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

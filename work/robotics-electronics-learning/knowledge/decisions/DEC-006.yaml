@@ -1,0 +1,26 @@
+{
+  "id": "DEC-006",
+  "title": "Adopt operational fidelity and continuous engineering projects (PD-12–16)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Integrated learning, simulation and physical implementation with shared state and reusable device models",
+      "tradeoffs": "Requires fidelity, integration, performance and licensing verification; specific implementation remains open"
+    },
+    {
+      "name": "Isolated symbolic simulations or visual fidelity alone",
+      "tradeoffs": "Higher rework or weaker learning transfer; may be useful in narrow contexts"
+    }
+  ],
+  "preferred": "Integrated learning, simulation and physical implementation with shared state and reusable device models",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-interactive-engineering-workspace.md"
+  ],
+  "affected_ids": [
+    "FACT-005",
+    "FACT-024",
+    "FACT-026",
+    "FACT-030"
+  ]
+}

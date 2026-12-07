@@ -1,0 +1,24 @@
+{
+  "id": "DEC-008",
+  "title": "Adopt reuse-first open-source 3D evaluation baseline (TD-07–14)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Three.js/R3F, GLB, parametric assets, versioned registry, future interoperability, stable compatible releases",
+      "tradeoffs": "Requires fidelity, integration, performance and licensing verification; specific implementation remains open"
+    },
+    {
+      "name": "Custom geometry/rendering ecosystem or unqualified newest dependencies",
+      "tradeoffs": "Higher rework or weaker learning transfer; may be useful in narrow contexts"
+    }
+  ],
+  "preferred": "Three.js/R3F, GLB, parametric assets, versioned registry, future interoperability, stable compatible releases",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-interactive-engineering-workspace.md"
+  ],
+  "affected_ids": [
+    "FACT-029",
+    "FACT-032"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "FACT-032",
+  "key": "technology.3d_direction",
+  "value": "Favor Three.js and React Three Fiber, glTF/GLB, code-driven parametric assets and AI-assisted asset authoring, open-source reuse, future OpenUSD/SimReady interoperability; stable compatible versions and isolated experimental PoCs; final dependencies pending",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

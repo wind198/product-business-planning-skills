@@ -1,0 +1,15 @@
+{
+  "id": "FACT-031",
+  "key": "product.visual_strategy",
+  "value": "3D where educationally useful, complement 2D and plots; interactive operational fidelity over photorealism; rendering separate from numerical simulation",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

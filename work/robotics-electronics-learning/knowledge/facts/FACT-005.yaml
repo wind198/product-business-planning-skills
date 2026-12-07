@@ -1,15 +1,24 @@
 {
   "id": "FACT-005",
   "key": "product.outcome",
-  "value": "Independently design, implement, test and debug electronic and robotic systems",
-  "status": "proposed",
+  "value": "Independently design, implement, test and debug real electronic and robotic systems; independent physical implementation success is a primary educational KPI",
+  "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
-    "type": "discussion",
-    "ref": "history/2026-11-27-discovery.md"
+    "type": "user",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Independently design, implement, test and debug electronic and robotic systems",
+      "source": {
+        "type": "discussion",
+        "ref": "history/2026-11-27-discovery.md"
+      }
+    }
+  ]
 }

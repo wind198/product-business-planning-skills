@@ -1,0 +1,15 @@
+{
+  "id": "FACT-037",
+  "key": "product.device_sdk",
+  "value": "Candidate static/parametric/interactive device assets with stable terminal IDs, simulation bindings, controls, dimensions, provenance and tests",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

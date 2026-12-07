@@ -7,3 +7,6 @@ Thesis-driven venture planning: [world evolution](documents/world-evolution-thes
 
 ## Current focus — 2026-12-08
 Electronics-first simulation-native engineering education; community human authors with AI assistance; reduce simulation-to-real-device gap. See [strategy history](history/2026-12-08-strategy-consolidation.md), [community authoring](documents/community-authoring-strategy.md), [simulation-to-reality](documents/simulation-to-reality.md), and state/checkpoint.yaml. Research leads are in investigations/.
+
+## Latest checkpoint
+[Interactive engineering workspace](documents/interactive-engineering-workspace.md) and [discussion history](history/2026-12-08-interactive-engineering-workspace.md) capture PD-12–21 and TD-07–14. Next: bounded executable lesson and physical transfer experiment; no PoC run.
