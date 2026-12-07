@@ -1,0 +1,15 @@
+{
+  "id": "FACT-024",
+  "key": "product.simulation_transfer",
+  "value": "Reduce the gap between simplified simulations and real-world devices as a core value direction",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

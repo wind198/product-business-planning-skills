@@ -22,3 +22,6 @@ Initial audience, geography/language, business objective. All detailed scope and
 
 ## Strategic update — 2026-12-06
 Global, high-growth, broad engineering education including younger learners; mission and planning approach in [venture thesis](venture-thesis.md). Earlier next-decision section is historical; current checkpoint governs. Career-transition beachhead is under review.
+
+## Product refinement — 2026-12-08
+Electronics-first simulation-native teaching, community human authors with AI assistance, and shorter transfer to real devices. Expansion into embedded, automation, robotics and physical product engineering. The earlier hardware-independent concept applies to initial learning, not the whole progression. See [simulation-to-reality](simulation-to-reality.md).

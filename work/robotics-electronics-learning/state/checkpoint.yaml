@@ -1,5 +1,5 @@
 {
-  "current_focus": "world_evolution_and_venture_thesis",
+  "current_focus": "electronics_simulation_to_reality_research",
   "completed": [
     "product_direction_approved",
     "idea_brief_drafted",
@@ -11,7 +11,14 @@
     "high_growth_objective_selected",
     "broad_audience_approved",
     "thesis_driven_planning_approved",
-    "world_and_venture_thesis_drafted"
+    "world_and_venture_thesis_drafted",
+    "world_evolution_research_round_1_synthesized",
+    "democratization_research_round_2_synthesized",
+    "strategic_horizons_accepted",
+    "human_authored_community_content_accepted",
+    "electronics_first_positioning_accepted",
+    "simulation_to_reality_value_identified",
+    "authoring_and_simulation_research_leads_recorded"
   ],
   "known_keys": [
     "product.domain",
@@ -32,19 +39,32 @@
     "product.mission",
     "market.language",
     "business.positioning",
-    "validation.reddit_signal"
+    "validation.reddit_signal",
+    "business.research_policy",
+    "business.strategic_horizons",
+    "product.academic_authority",
+    "business.content_supply",
+    "product.simulation_transfer",
+    "product.fidelity_model",
+    "product.device_registry",
+    "business.author_cold_start",
+    "product.content_unit",
+    "technology.simulation_strategy"
   ],
   "open_questions": [
-    "Select initial beachhead after thesis research",
-    "Confirm language",
-    "Select first learning outcome and pilot",
-    "Define business model and funding"
+    "Select initial learner and learning outcome",
+    "Select initial simulation engine and device-model fidelity scope after comparative research",
+    "Define physical transfer pilot and safety boundaries",
+    "Define author onboarding, review and licensing policy",
+    "Define author compensation, learner pricing, funding and unit economics",
+    "Confirm language"
   ],
   "next_actions": [
-    "research_world_evolution_and_counterevidence",
-    "review_venture_thesis_and_structural_bottlenecks",
-    "compare_initial_wedges",
-    "define_and_validate_first_learning_loop"
+    "verify_direct_competitors_and_simulation_to_reality_capabilities",
+    "evaluate_engine_and_real_device_model_feasibility",
+    "define_bounded_executable_lesson_and_physical_transfer_pilot",
+    "evaluate_authoring_economics_and_governance",
+    "review_initial_wedge_and_mvp"
   ],
-  "last_source_revision": "4cbcf7638aa7335ec789cecf39ebd3d92d8227fd"
+  "last_source_revision": "07bb972bd9fc65116066466351709572fcbee6ce"
 }

@@ -1,0 +1,27 @@
+{
+  "id": "DEC-005",
+  "title": "Focus on electronics-first simulation-native teaching and physical transfer",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Engineering-specific teaching with a shorter simulation-to-device bridge",
+      "tradeoffs": "Requires evidence, disciplined scope and investment in reusable infrastructure"
+    },
+    {
+      "name": "Generic course marketplace or standalone simulator",
+      "tradeoffs": "Less alignment with practical engineering competence"
+    }
+  ],
+  "preferred": "Engineering-specific teaching with a shorter simulation-to-device bridge",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-strategy-consolidation.md"
+  ],
+  "affected_ids": [
+    "FACT-001",
+    "FACT-002",
+    "FACT-004",
+    "FACT-018",
+    "FACT-024"
+  ]
+}

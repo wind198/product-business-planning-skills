@@ -1,0 +1,15 @@
+{
+  "id": "FACT-022",
+  "key": "product.academic_authority",
+  "value": "Human-authored academic material, AI-assisted; humans accountable for academic quality and publication",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

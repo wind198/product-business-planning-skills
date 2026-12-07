@@ -1,0 +1,15 @@
+{
+  "id": "FACT-025",
+  "key": "product.fidelity_model",
+  "value": "Progressive conceptual, behavioral, device-specific simulation and physical implementation stages",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

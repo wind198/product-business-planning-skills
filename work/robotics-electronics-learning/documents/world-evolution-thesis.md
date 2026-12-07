@@ -24,3 +24,6 @@ Status: working strategic hypothesis; research pending. See [founder decisions](
 4. AI commoditizes courses: differentiated value must come from reliable labs, assessment and real-world transfer.
 
 No forecast of layoffs, job creation, TAM or demand is treated as confirmed. Revisit thesis when evidence contradicts causal links, not merely when a survey reports weak current interest.
+
+## Research synthesis update — 2026-12-08
+Two rounds of structural research summarized in [world and democratization research](../investigations/world-and-democratization-research.md). Prioritize published institutional, academic, industry and expert evidence; surveys supplementary. AI augmentation and slow adoption remain credible alternatives. Aim to create more capable engineers rather than depend on software job loss. Sources require re-verification; no forecast or TAM approved.
