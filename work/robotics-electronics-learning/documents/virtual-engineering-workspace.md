@@ -13,3 +13,6 @@ Three.js / React Three Fiber, GLB/glTF, existing CAD/parametric geometry and com
 One human-authored electronics lesson with author review, interactive 3D/schematic, actual electrical simulation and measured output, behavioral assignment and safe physical build using corresponding components. RC circuit for simple integration or transistor DC motor control for richer transfer; choose after spike. Minimal author tooling, no broad course marketplace, no universal simulation or robotics suite.
 
 Measure independent physical build completion (primary educational metric), time to working device, debugging time, simulation-to-measurement error within defined conditions, author time-to-publish, device reuse, and cost per completed practical lab. Define thresholds, baseline and safety review before pilot. No results or committed MVP.
+
+## Pilot decision update — 2026-12-08
+See [pilot definition](pilot-definition.md) and [runtime PoC handoff](../investigations/engineering-runtime-poc-handoff.md). Pilot direction accepted; exact first experiment, architecture and dependencies remain open.

@@ -1,0 +1,15 @@
+{
+  "id": "FACT-038",
+  "key": "product.pilot_curriculum",
+  "value": "Progressive labs: electrical foundations, RC dynamics, transistor switching, DC motor, optional MCU/PWM; first technical experiment LED/resistor or RC only",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-pilot-and-handoff.md"
+  },
+  "history": []
+}

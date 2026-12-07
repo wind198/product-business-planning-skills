@@ -1,0 +1,25 @@
+{
+  "id": "DEC-010",
+  "title": "Separate runtime and educational authoring PoCs (PP-03–06)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Shared model, code-first SDK, AI-assisted human authors, independent second-author validation",
+      "tradeoffs": "Bounded proof of feasibility; requires later expansion and evidence"
+    },
+    {
+      "name": "Full visual author editor or learner AI tutor first",
+      "tradeoffs": "Higher complexity before core learning and contributor loop is proven"
+    }
+  ],
+  "preferred": "Shared model, code-first SDK, AI-assisted human authors, independent second-author validation",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-pilot-and-handoff.md"
+  ],
+  "affected_ids": [
+    "FACT-039",
+    "FACT-040",
+    "FACT-041"
+  ]
+}

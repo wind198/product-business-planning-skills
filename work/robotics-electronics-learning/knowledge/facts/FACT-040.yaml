@@ -1,0 +1,15 @@
+{
+  "id": "FACT-040",
+  "key": "validation.pilot_method",
+  "value": "Independent physical build and measurement plus independent second-author lesson without platform core modifications",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-pilot-and-handoff.md"
+  },
+  "history": []
+}

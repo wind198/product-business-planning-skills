@@ -1,0 +1,25 @@
+{
+  "id": "DEC-009",
+  "title": "Adopt bounded progressive electronics pilot (PP-01–02, PP-07)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Progressive motor-control curriculum; first LED/resistor or RC experiment, corresponding physical build",
+      "tradeoffs": "Bounded proof of feasibility; requires later expansion and evidence"
+    },
+    {
+      "name": "Full electronics or robotics platform first",
+      "tradeoffs": "Increases scope before validation"
+    }
+  ],
+  "preferred": "Progressive motor-control curriculum; first LED/resistor or RC experiment, corresponding physical build",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-pilot-and-handoff.md"
+  ],
+  "affected_ids": [
+    "FACT-036",
+    "FACT-038",
+    "FACT-040"
+  ]
+}

@@ -11,3 +11,6 @@ Proposed single electronics executable lesson, authoring/review loop, simulation
 
 ## Candidate virtual laboratory pilot — 2026-12-08
 See [virtual engineering workspace](virtual-engineering-workspace.md): one executable electronics lesson, synchronized schematic/3D and analytical views, mature electrical engine, human authoring/review, behavioral assessment and corresponding physical build. RC and low-voltage motor control are candidates. Define success criteria and safety boundaries before implementation. No MVP approval.
+
+## Accepted pilot direction — 2026-12-08
+See [pilot definition](pilot-definition.md). Progressive DC motor curriculum, first LED/resistor or RC runtime experiment only; separate runtime and code-first educational authoring PoCs; independent physical build and second author validation. Candidate thresholds need refinement. MVP remains unapproved.

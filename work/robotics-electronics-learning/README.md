@@ -10,3 +10,6 @@ Electronics-first simulation-native engineering education; community human autho
 
 ## Operational fidelity and 3D reuse — 2026-12-08
 See [virtual engineering workspace](documents/virtual-engineering-workspace.md), [discussion history](history/2026-12-08-operational-fidelity-3d.md) and the three new investigations. Next: define a bounded lesson and physical transfer experiment.
+
+## Resume in a new session — 2026-12-08
+Pilot direction accepted. Start with [runtime PoC handoff](investigations/engineering-runtime-poc-handoff.md), [pilot definition](documents/pilot-definition.md) and state/checkpoint.yaml. Next action: draft Engineering Runtime PoC specification. No code implementation or MVP approval yet.

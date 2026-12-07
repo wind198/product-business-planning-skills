@@ -1,15 +1,24 @@
 {
   "id": "FACT-036",
   "key": "product.pilot_candidate",
-  "value": "Bounded virtual electronics laboratory: one executable lesson, synchronized 2D/3D, electrical solver, functional assessment and physical transfer; RC or transistor motor control; minimal author tooling",
-  "status": "proposed",
+  "value": "Bounded virtual electronics laboratory pilot with progressive DC motor curriculum; first runtime PoC only LED/resistor or RC; synchronized 2D/3D, solver, functional assessment and physical transfer; code-first authoring PoC shares runtime model",
+  "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
-    "type": "discussion",
-    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+    "type": "user",
+    "ref": "history/2026-12-08-pilot-and-handoff.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Bounded virtual electronics laboratory: one executable lesson, synchronized 2D/3D, electrical solver, functional assessment and physical transfer; RC or transistor motor control; minimal author tooling",
+      "source": {
+        "type": "discussion",
+        "ref": "history/2026-12-08-operational-fidelity-3d.md"
+      }
+    }
+  ]
 }
