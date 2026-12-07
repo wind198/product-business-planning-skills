@@ -5,3 +5,6 @@ Prove educational outcomes before broad simulation coverage. Earlier discussion 
 Proposed first slice: interactive concepts, guided practice, independent assignment and feedback; select concrete first learner/project after discovery. Potential non-goals: full simulator replacement, advanced ROS2/Isaac Sim integration in first release.
 
 Success measures to validate: independent task completion, learning gains, retention and willingness to commit time/money.
+
+## Candidate first slice — 2026-12-08
+Proposed single electronics executable lesson, authoring/review loop, simulation measurement and functional assignment, then bounded low-voltage real-device build and measurement comparison. Select exact learning outcome, engine, component and success thresholds after feasibility research. Earlier counts remain exploratory; no MVP approval.

@@ -4,3 +4,6 @@ Approved direction: education-first simulation-based learning for people without
 
 ## Current focus
 Thesis-driven venture planning: [world evolution](documents/world-evolution-thesis.md) and [venture thesis](documents/venture-thesis.md). Earlier discovery is retained; see the checkpoint for next actions.
+
+## Current focus — 2026-12-08
+Electronics-first simulation-native engineering education; community human authors with AI assistance; reduce simulation-to-real-device gap. See [strategy history](history/2026-12-08-strategy-consolidation.md), [community authoring](documents/community-authoring-strategy.md), [simulation-to-reality](documents/simulation-to-reality.md), and state/checkpoint.yaml. Research leads are in investigations/.

@@ -1,0 +1,24 @@
+{
+  "id": "DEC-004",
+  "title": "Adopt human-led community authoring",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Community authors with AI assistance and human quality accountability",
+      "tradeoffs": "Requires evidence, disciplined scope and investment in reusable infrastructure"
+    },
+    {
+      "name": "Fully automated content or exclusively first-party production",
+      "tradeoffs": "Quality risks or labor-intensive scale"
+    }
+  ],
+  "preferred": "Community authors with AI assistance and human quality accountability",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-strategy-consolidation.md"
+  ],
+  "affected_ids": [
+    "FACT-022",
+    "FACT-023"
+  ]
+}

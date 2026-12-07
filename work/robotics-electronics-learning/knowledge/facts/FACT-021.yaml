@@ -1,0 +1,15 @@
+{
+  "id": "FACT-021",
+  "key": "business.strategic_horizons",
+  "value": "H1 engineering education; H2 engineering creation platform; H3 explore AI-native engineering infrastructure",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

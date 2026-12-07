@@ -1,0 +1,24 @@
+{
+  "id": "DEC-003",
+  "title": "Use published structural evidence and horizon-based strategy",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Thesis-driven engineering education → creation → AI infrastructure",
+      "tradeoffs": "Requires evidence, disciplined scope and investment in reusable infrastructure"
+    },
+    {
+      "name": "Survey-led or single-segment strategy",
+      "tradeoffs": "May miss emerging opportunities or overcommit to today's preferences"
+    }
+  ],
+  "preferred": "Thesis-driven engineering education → creation → AI infrastructure",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-strategy-consolidation.md"
+  ],
+  "affected_ids": [
+    "FACT-020",
+    "FACT-021"
+  ]
+}

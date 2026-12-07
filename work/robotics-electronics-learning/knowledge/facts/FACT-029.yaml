@@ -1,0 +1,15 @@
+{
+  "id": "FACT-029",
+  "key": "technology.simulation_strategy",
+  "value": "Integrate mature simulation engines before developing proprietary ones; evaluate accuracy, API, cost and license",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

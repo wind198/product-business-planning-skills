@@ -1,11 +1,11 @@
 {
   "workflow": "idea-to-mvp",
-  "phase": "venture_thesis",
+  "phase": "product_strategy_and_feasibility",
   "status": "in_progress",
   "active_tasks": [
-    "world_evolution_research",
-    "venture_thesis",
-    "strategic_backcasting"
+    "electronics_competitive_research",
+    "simulation_to_reality_feasibility",
+    "community_authoring_strategy"
   ],
   "blocked_by": [],
   "needs_review": [
@@ -14,7 +14,11 @@
     "validation_experiments",
     "initial_customer_segment",
     "business_model",
-    "mvp_scope"
+    "mvp_scope",
+    "simulation_engine_selection",
+    "physical_transfer_pilot",
+    "author_governance",
+    "author_and_learner_economics"
   ],
-  "next_action": "research_world_evolution_and_counterevidence"
+  "next_action": "verify_direct_competitors_and_simulation_to_reality_capabilities"
 }

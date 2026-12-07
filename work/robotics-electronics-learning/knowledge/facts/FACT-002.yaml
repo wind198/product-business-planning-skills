@@ -1,15 +1,24 @@
 {
   "id": "FACT-002",
   "key": "product.method",
-  "value": "Simulation-based learning",
+  "value": "Simulation-first teaching with interactive experimentation and a shortened bridge to physical devices",
   "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
     "type": "user",
-    "ref": "history/2026-11-27-discovery.md"
+    "ref": "history/2026-12-08-strategy-consolidation.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Simulation-based learning",
+      "source": {
+        "type": "user",
+        "ref": "history/2026-11-27-discovery.md"
+      }
+    }
+  ]
 }

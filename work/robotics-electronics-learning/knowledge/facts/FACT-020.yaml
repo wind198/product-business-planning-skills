@@ -1,0 +1,15 @@
+{
+  "id": "FACT-020",
+  "key": "business.research_policy",
+  "value": "Thesis-led structural research using published news, academic papers, institutional data and expert analysis; surveys supplementary",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

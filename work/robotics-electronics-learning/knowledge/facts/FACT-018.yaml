@@ -1,15 +1,24 @@
 {
   "id": "FACT-018",
   "key": "business.positioning",
-  "value": "Career transition as initial commercial positioning (beachhead under review); independent engineering mastery as foundation; career ecosystem as long-term ambition",
+  "value": "Electronics-first simulation-native engineering education; career transition is a candidate use case, not the sole positioning; engineering mastery as foundation and creation infrastructure as long-term expansion",
   "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
     "type": "user",
-    "ref": "history/2026-12-06-venture-thesis.md"
+    "ref": "history/2026-12-08-strategy-consolidation.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Career transition as initial commercial positioning (beachhead under review); independent engineering mastery as foundation; career ecosystem as long-term ambition",
+      "source": {
+        "type": "user",
+        "ref": "history/2026-12-06-venture-thesis.md"
+      }
+    }
+  ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "FACT-026",
+  "key": "product.device_registry",
+  "value": "Community-contributed real-device models, provenance, validity domain and physical verification where applicable",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

@@ -43,3 +43,6 @@ Proposed experiments (no results): landing page with 10% qualified visitor waitl
 
 ## Discovery update — 2026-12-06
 Founder-reported Reddit feedback challenges the career-transition beachhead. Raw data and sample not supplied; no population inference. Initial segment priorities above are historical hypotheses, not current selections. Research the [world evolution thesis](world-evolution-thesis.md) and compare motivated learner segments before selecting a wedge.
+
+## Competitive research update — 2026-12-08
+Simulation-first alone is not a demonstrated differentiator. See [electronics simulation ecosystem](../investigations/electronics-simulation-ecosystem.md) for direct competitors and verification plan. Investigate actual author extensibility and real-device transfer before claiming market gaps. No hands-on comparison or traction evidence yet.

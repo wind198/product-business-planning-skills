@@ -1,0 +1,15 @@
+{
+  "id": "FACT-027",
+  "key": "business.author_cold_start",
+  "value": "Standalone authoring productivity; modular contributions; lecturers and engineers as candidate founding authors; marketplace after demonstrated value",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}

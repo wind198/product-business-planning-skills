@@ -28,3 +28,6 @@ Pre-register thresholds, cohorts, measurement windows and stop criteria before p
 
 ## Open decisions
 Initial beachhead following negative Reddit signal; first learning outcome and pilot; funding and revenue model; language; product scope. See [world thesis](world-evolution-thesis.md) and [market analysis](market-analysis.md).
+
+## Strategic refinement — 2026-12-08
+Accepted horizons: engineering education → engineering creation → exploration of AI-native engineering infrastructure. Initial focus electronics/embedded; not generic LMS or Coursera positioning. Community authors with AI assistance; human academic ownership; simulation-first with real-device transfer as core value. See [community authoring](community-authoring-strategy.md), [simulation-to-reality](simulation-to-reality.md). Earlier career-transition positioning is historical, not the exclusive entry strategy. Specific technical and commercial mechanisms remain proposals.

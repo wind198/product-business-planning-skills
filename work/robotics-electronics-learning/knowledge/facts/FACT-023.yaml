@@ -1,0 +1,15 @@
+{
+  "id": "FACT-023",
+  "key": "business.content_supply",
+  "value": "Community-powered authoring with AI agents and shared simulation infrastructure; founding community plus first-party reference material",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-strategy-consolidation.md"
+  },
+  "history": []
+}
