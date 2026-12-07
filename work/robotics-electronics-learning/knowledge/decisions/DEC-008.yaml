@@ -1,0 +1,26 @@
+{
+  "id": "DEC-008",
+  "title": "Reuse mature engineering simulation and 3D assets (TD-01–14)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Reuse-first, browser-first where feasible, stable compatible versions, license/verification governance; evaluate preferred stack",
+      "tradeoffs": "Requires integration, validation, license review and bounded scope"
+    },
+    {
+      "name": "Build proprietary solvers and geometry from scratch",
+      "tradeoffs": "Higher initial capital and maintenance cost"
+    }
+  ],
+  "preferred": "Reuse-first, browser-first where feasible, stable compatible versions, license/verification governance; evaluate preferred stack",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-operational-fidelity-3d.md"
+  ],
+  "affected_ids": [
+    "FACT-029",
+    "FACT-033",
+    "FACT-034",
+    "FACT-035"
+  ]
+}

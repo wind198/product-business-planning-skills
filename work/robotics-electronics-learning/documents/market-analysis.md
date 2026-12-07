@@ -46,3 +46,6 @@ Founder-reported Reddit feedback challenges the career-transition beachhead. Raw
 
 ## Competitive research update — 2026-12-08
 Simulation-first alone is not a demonstrated differentiator. See [electronics simulation ecosystem](../investigations/electronics-simulation-ecosystem.md) for direct competitors and verification plan. Investigate actual author extensibility and real-device transfer before claiming market gaps. No hands-on comparison or traction evidence yet.
+
+## Competitive refinement — 2026-12-08
+Published competitor descriptions show precedents for realistic components, 3D, functional assessment, author contributions and simulation-to-physical learning. Integrated operational workflow is our differentiation hypothesis, not a verified moat. See [competitive workflow analysis](../investigations/competitive-workflow-analysis.md). Practical prototyping plus minimal author tooling is a proposed wedge.

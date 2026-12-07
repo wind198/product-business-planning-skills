@@ -1,0 +1,15 @@
+{
+  "id": "FACT-034",
+  "key": "technology.browser_execution",
+  "value": "Browser-first simulation and rendering where technically and economically feasible",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}

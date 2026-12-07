@@ -1,0 +1,25 @@
+{
+  "id": "DEC-006",
+  "title": "Prioritize operational fidelity and project continuity (PD-12–16)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Integrated engineering workflow with shared project state and physical implementation outcomes",
+      "tradeoffs": "Requires integration, validation, license review and bounded scope"
+    },
+    {
+      "name": "Isolated simulation features or visual fidelity alone",
+      "tradeoffs": "May not support transferable practical skills"
+    }
+  ],
+  "preferred": "Integrated engineering workflow with shared project state and physical implementation outcomes",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-operational-fidelity-3d.md"
+  ],
+  "affected_ids": [
+    "FACT-026",
+    "FACT-030",
+    "FACT-031"
+  ]
+}

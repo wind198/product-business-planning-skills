@@ -1,0 +1,24 @@
+{
+  "id": "DEC-007",
+  "title": "Use interactive 3D where applicable (PD-17–21)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Synchronized 3D, schematic and analytical views; separate rendering and solver",
+      "tradeoffs": "Requires integration, validation, license review and bounded scope"
+    },
+    {
+      "name": "Symbolic-only or photorealism-first",
+      "tradeoffs": "Either limits physical workflow familiarity or increases cost without proven learning value"
+    }
+  ],
+  "preferred": "Synchronized 3D, schematic and analytical views; separate rendering and solver",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-operational-fidelity-3d.md"
+  ],
+  "affected_ids": [
+    "FACT-026",
+    "FACT-032"
+  ]
+}

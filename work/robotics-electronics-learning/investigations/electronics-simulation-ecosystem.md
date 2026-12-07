@@ -23,3 +23,6 @@ Direct competitor leads: [Zen Circuit Lab](https://zencircuitlab.com/), [Breadbo
 - Record cost, time-to-build, time-to-debug, model error and independent learner transfer. Thresholds and sample design pending.
 
 PD-01–06 (executable lesson, electronics fundamentals, reuse, community authors, simulation-first not only, extensible infrastructure) and PD-07–11 (transferability, fidelity progression, device registry, traceability, physical competence) were discussed; core direction approved, detailed mechanisms remain proposed.
+
+## Follow-up investigations — 2026-12-08
+See [competitive workflow analysis](competitive-workflow-analysis.md), [unified electronics workspace](unified-electronics-workspace.md), and [open-source 3D engineering](open-source-3d-engineering.md). These record follow-up research and evaluation candidates; no tests executed.

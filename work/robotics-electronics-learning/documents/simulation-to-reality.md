@@ -21,3 +21,6 @@ Learn → experiment → design with real parts → validate within model limits
 
 ## Validation
 Compare simulation-only versus simulation-to-physical learning on independent completion, debugging time, safety and measured/predicted behavior. Define baselines, component constraints, tolerance and acceptable error before experiments. Verify education value, authoring cost and maintenance burden. No pilot results yet.
+
+## Accepted refinement — 2026-12-08
+PD-12–21: operational fidelity, shared project state, reusable multi-representation devices, independent physical build success, integrated workflow and interactive 3D where applicable. Rendering does not determine electrical behavior. See [virtual engineering workspace](virtual-engineering-workspace.md). Specific model contracts and fidelity thresholds remain proposed.

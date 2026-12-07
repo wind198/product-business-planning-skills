@@ -1,0 +1,15 @@
+{
+  "id": "FACT-031",
+  "key": "product.project_continuity",
+  "value": "Synchronize schematic, physical workspace and analytical views over shared engineering project state",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}
