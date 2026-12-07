@@ -1,0 +1,15 @@
+{
+  "id": "FACT-034",
+  "key": "market.entry_wedge",
+  "value": "Practical electronics prototyping learner product supported by minimal educator authoring; compare alternatives before selection",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

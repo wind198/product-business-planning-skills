@@ -1,10 +1,11 @@
 {
   "workflow": "idea-to-mvp",
-  "phase": "product_strategy_and_feasibility",
+  "phase": "bounded_product_experiment_definition",
   "status": "in_progress",
   "active_tasks": [
-    "electronics_competitive_research",
-    "simulation_to_reality_feasibility",
+    "initial_learning_wedge",
+    "simulation_to_reality_pilot",
+    "interactive_3d_feasibility",
     "community_authoring_strategy"
   ],
   "blocked_by": [],
@@ -18,7 +19,10 @@
     "simulation_engine_selection",
     "physical_transfer_pilot",
     "author_governance",
-    "author_and_learner_economics"
+    "author_and_learner_economics",
+    "shared_project_format",
+    "3d_asset_licensing_and_performance",
+    "operational_fidelity_metrics"
   ],
-  "next_action": "verify_direct_competitors_and_simulation_to_reality_capabilities"
+  "next_action": "define_bounded_executable_lesson_and_physical_transfer_pilot"
 }

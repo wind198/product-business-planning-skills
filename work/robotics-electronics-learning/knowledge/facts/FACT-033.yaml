@@ -1,0 +1,15 @@
+{
+  "id": "FACT-033",
+  "key": "product.transfer_pilot",
+  "value": "Candidate RC circuit integration spike and transistor-based DC motor teaching module; compare virtual prediction to physical measurements; no approved scope or results",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

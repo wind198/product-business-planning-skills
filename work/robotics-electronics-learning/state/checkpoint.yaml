@@ -1,5 +1,5 @@
 {
-  "current_focus": "electronics_simulation_to_reality_research",
+  "current_focus": "bounded_electronics_product_experiment",
   "completed": [
     "product_direction_approved",
     "idea_brief_drafted",
@@ -18,7 +18,12 @@
     "human_authored_community_content_accepted",
     "electronics_first_positioning_accepted",
     "simulation_to_reality_value_identified",
-    "authoring_and_simulation_research_leads_recorded"
+    "authoring_and_simulation_research_leads_recorded",
+    "competitive_physical_transfer_research_synthesized",
+    "operational_fidelity_and_project_continuity_accepted",
+    "unified_workspace_feasibility_candidates_recorded",
+    "interactive_3d_direction_accepted",
+    "open_source_3d_reuse_baseline_accepted"
   ],
   "known_keys": [
     "product.domain",
@@ -49,22 +54,30 @@
     "product.device_registry",
     "business.author_cold_start",
     "product.content_unit",
-    "technology.simulation_strategy"
+    "technology.simulation_strategy",
+    "product.project_continuity",
+    "product.visual_strategy",
+    "technology.3d_direction",
+    "product.transfer_pilot",
+    "market.entry_wedge",
+    "technology.project_format",
+    "technology.browser_execution",
+    "product.device_sdk"
   ],
   "open_questions": [
-    "Select initial learner and learning outcome",
-    "Select initial simulation engine and device-model fidelity scope after comparative research",
-    "Define physical transfer pilot and safety boundaries",
+    "Select initial learner and learning outcome; compare proposed practical prototyping wedge",
+    "Select first lesson and bounded physical transfer pilot, safety and measurable gates",
+    "Select simulation engine, shared project format and 3D assets after PoC/license review",
     "Define author onboarding, review and licensing policy",
     "Define author compensation, learner pricing, funding and unit economics",
     "Confirm language"
   ],
   "next_actions": [
-    "verify_direct_competitors_and_simulation_to_reality_capabilities",
-    "evaluate_engine_and_real_device_model_feasibility",
     "define_bounded_executable_lesson_and_physical_transfer_pilot",
+    "evaluate_shared_project_model_simulation_and_3d_asset_integration",
+    "verify_competitor_and_dependency_claims_with_current_sources_and_hands_on_tests",
     "evaluate_authoring_economics_and_governance",
     "review_initial_wedge_and_mvp"
   ],
-  "last_source_revision": "07bb972bd9fc65116066466351709572fcbee6ce"
+  "last_source_revision": "52d6fc4a5015d765275d3ec76b22faeebb8fc592"
 }

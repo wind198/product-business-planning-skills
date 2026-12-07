@@ -1,0 +1,15 @@
+{
+  "id": "FACT-030",
+  "key": "product.project_continuity",
+  "value": "Shared engineering project state across synchronized 2D schematic, 3D physical workspace, simulation and analytical/instrument views, supporting real-world transfer",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
+  },
+  "history": []
+}

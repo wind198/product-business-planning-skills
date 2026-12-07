@@ -1,0 +1,25 @@
+{
+  "id": "DEC-007",
+  "title": "Adopt interactive 3D where applicable (PD-17–21)",
+  "status": "accepted",
+  "alternatives": [
+    {
+      "name": "Synchronized 2D/3D/analysis, separate rendering and behavior, reusable device assets",
+      "tradeoffs": "Requires fidelity, integration, performance and licensing verification; specific implementation remains open"
+    },
+    {
+      "name": "3D-only or static photorealistic representation",
+      "tradeoffs": "Higher rework or weaker learning transfer; may be useful in narrow contexts"
+    }
+  ],
+  "preferred": "Synchronized 2D/3D/analysis, separate rendering and behavior, reusable device assets",
+  "authorized_by": "user",
+  "source_refs": [
+    "history/2026-12-08-interactive-engineering-workspace.md"
+  ],
+  "affected_ids": [
+    "FACT-026",
+    "FACT-030",
+    "FACT-031"
+  ]
+}

@@ -1,15 +1,24 @@
 {
   "id": "FACT-029",
   "key": "technology.simulation_strategy",
-  "value": "Integrate mature simulation engines before developing proprietary ones; evaluate accuracy, API, cost and license",
-  "status": "proposed",
+  "value": "Reuse mature simulation engines and latest stable compatible open-source engineering infrastructure before proprietary development; verify accuracy, APIs, cost, license and compatibility; no engine selected",
+  "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
-    "type": "discussion",
-    "ref": "history/2026-12-08-strategy-consolidation.md"
+    "type": "user",
+    "ref": "history/2026-12-08-interactive-engineering-workspace.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Integrate mature simulation engines before developing proprietary ones; evaluate accuracy, API, cost and license",
+      "source": {
+        "type": "discussion",
+        "ref": "history/2026-12-08-strategy-consolidation.md"
+      }
+    }
+  ]
 }
