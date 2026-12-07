@@ -7,3 +7,6 @@ Thesis-driven venture planning: [world evolution](documents/world-evolution-thes
 
 ## Current focus — 2026-12-08
 Electronics-first simulation-native engineering education; community human authors with AI assistance; reduce simulation-to-real-device gap. See [strategy history](history/2026-12-08-strategy-consolidation.md), [community authoring](documents/community-authoring-strategy.md), [simulation-to-reality](documents/simulation-to-reality.md), and state/checkpoint.yaml. Research leads are in investigations/.
+
+## Operational fidelity and 3D reuse — 2026-12-08
+See [virtual engineering workspace](documents/virtual-engineering-workspace.md), [discussion history](history/2026-12-08-operational-fidelity-3d.md) and the three new investigations. Next: define a bounded lesson and physical transfer experiment.

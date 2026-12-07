@@ -11,3 +11,6 @@ Sequence is proposed, no dates or budgets committed. SRS, pricing and GTM are pe
 
 ## Strategic horizons — 2026-12-08
 Accepted direction: education first (electronics/embedded), creation platform next, AI-native engineering infrastructure exploration later. Prioritize simulation-to-physical transfer and reusable authoring assets. Earlier feature sequence remains exploratory; defer generic LMS/marketplace and broad robotics coverage until evidence supports them.
+
+## Pilot-before-platform refinement — 2026-12-08
+Prove one end-to-end physical transfer lesson using synchronized schematic/3D, reusable components and mature electrical simulation before extending to firmware, automation and robotics. Engine selection and release scope remain open.

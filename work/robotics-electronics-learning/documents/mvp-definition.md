@@ -8,3 +8,6 @@ Success measures to validate: independent task completion, learning gains, reten
 
 ## Candidate first slice — 2026-12-08
 Proposed single electronics executable lesson, authoring/review loop, simulation measurement and functional assignment, then bounded low-voltage real-device build and measurement comparison. Select exact learning outcome, engine, component and success thresholds after feasibility research. Earlier counts remain exploratory; no MVP approval.
+
+## Candidate virtual laboratory pilot — 2026-12-08
+See [virtual engineering workspace](virtual-engineering-workspace.md): one executable electronics lesson, synchronized schematic/3D and analytical views, mature electrical engine, human authoring/review, behavioral assessment and corresponding physical build. RC and low-voltage motor control are candidates. Define success criteria and safety boundaries before implementation. No MVP approval.

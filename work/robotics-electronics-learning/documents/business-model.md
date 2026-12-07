@@ -4,3 +4,6 @@ Free/donations (accessibility, unpredictable revenue); freemium (free foundation
 
 ## Platform model refinement — 2026-12-08
 Accepted community-powered supply, human academic authority, AI-assisted authoring and reusable simulation infrastructure. Founding authors plus reference material. Proposed modular contributions and authoring-tool-first cold start; consider open resources, paid modules, premium infrastructure, institutional licenses and sponsored curriculum. Compensation, pricing, IP, compute economics and market entry remain open. See [authoring strategy](community-authoring-strategy.md) and [research](../investigations/authoring-platform-research.md). Generic course marketplace is deferred; not the product identity.
+
+## Technical economics hypothesis — 2026-12-08
+Browser execution and reusable community device assets may reduce marginal compute and authoring effort. Model verification, asset production/review, AI inference, compilation, moderation and maintenance still incur costs. Measure cost per practical lab and author productivity before pricing or scaling.

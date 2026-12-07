@@ -1,0 +1,15 @@
+{
+  "id": "FACT-033",
+  "key": "technology.asset_reuse",
+  "value": "Reuse open-source engineering geometry and parametric generation with AI assistance; versioned asset-level license and verification metadata; latest stable compatible dependencies",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "FACT-036",
+  "key": "product.pilot_candidate",
+  "value": "Bounded virtual electronics laboratory: one executable lesson, synchronized 2D/3D, electrical solver, functional assessment and physical transfer; RC or transistor motor control; minimal author tooling",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}

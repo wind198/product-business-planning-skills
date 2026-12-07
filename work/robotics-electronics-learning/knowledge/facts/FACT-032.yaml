@@ -1,0 +1,15 @@
+{
+  "id": "FACT-032",
+  "key": "product.visualization",
+  "value": "Use interactive 3D where it meaningfully improves physical understanding; keep 2D and analytical views; separate rendering from numerical simulation",
+  "status": "confirmed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "user",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}

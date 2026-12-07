@@ -1,0 +1,15 @@
+{
+  "id": "FACT-037",
+  "key": "market.wedge_candidate",
+  "value": "Practical electronics prototyping supported by minimal educator tooling; customer segment and MVP still under review",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}

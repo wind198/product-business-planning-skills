@@ -31,3 +31,6 @@ Initial beachhead following negative Reddit signal; first learning outcome and p
 
 ## Strategic refinement — 2026-12-08
 Accepted horizons: engineering education → engineering creation → exploration of AI-native engineering infrastructure. Initial focus electronics/embedded; not generic LMS or Coursera positioning. Community authors with AI assistance; human academic ownership; simulation-first with real-device transfer as core value. See [community authoring](community-authoring-strategy.md), [simulation-to-reality](simulation-to-reality.md). Earlier career-transition positioning is historical, not the exclusive entry strategy. Specific technical and commercial mechanisms remain proposals.
+
+## Technology and differentiation refinement — 2026-12-08
+Prioritize operational fidelity and project continuity, interactive 3D where useful, open-source engineering assets and mature simulation infrastructure. Browser-first where feasible. Proprietary focus remains educational integration, authoring, assessment and physical transfer. See [workspace strategy](virtual-engineering-workspace.md).

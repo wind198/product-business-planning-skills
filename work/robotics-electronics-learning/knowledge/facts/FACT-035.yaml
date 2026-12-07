@@ -1,0 +1,15 @@
+{
+  "id": "FACT-035",
+  "key": "technology.workspace_candidates",
+  "value": "Evaluate Three.js, React Three Fiber, glTF/GLB, JSCAD, Circuit JSON, ngspice WASM, CircuitJS, MCU emulation, KiCad and Antmicro; future OpenUSD/SimReady interoperability; no final versions or engines selected",
+  "status": "proposed",
+  "scope": {
+    "project": "robotics-electronics-learning"
+  },
+  "revision": 1,
+  "source": {
+    "type": "discussion",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
+  },
+  "history": []
+}

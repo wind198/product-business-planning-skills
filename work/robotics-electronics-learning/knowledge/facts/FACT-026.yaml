@@ -1,15 +1,24 @@
 {
   "id": "FACT-026",
   "key": "product.device_registry",
-  "value": "Community-contributed real-device models, provenance, validity domain and physical verification where applicable",
-  "status": "proposed",
+  "value": "Reusable community multi-representation device models including 3D geometry, schematic symbols, pin mapping, interaction, simulation behavior, educational metadata, provenance, validity domain and verification where applicable",
+  "status": "confirmed",
   "scope": {
     "project": "robotics-electronics-learning"
   },
-  "revision": 1,
+  "revision": 2,
   "source": {
-    "type": "discussion",
-    "ref": "history/2026-12-08-strategy-consolidation.md"
+    "type": "user",
+    "ref": "history/2026-12-08-operational-fidelity-3d.md"
   },
-  "history": []
+  "history": [
+    {
+      "revision": 1,
+      "value": "Community-contributed real-device models, provenance, validity domain and physical verification where applicable",
+      "source": {
+        "type": "discussion",
+        "ref": "history/2026-12-08-strategy-consolidation.md"
+      }
+    }
+  ]
 }

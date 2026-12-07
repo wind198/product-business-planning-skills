@@ -12,3 +12,6 @@ Potential package: metadata, objectives, prerequisites, academic content, simula
 Candidate authors: educators and practicing engineers; other contributors include component developers and technical creators. Offer standalone teaching productivity before marketplace scale. Candidate incentives and revenue in business-model.md. Review provenance, model accuracy, pedagogy, IP, safety and accessibility. Avoid opaque moderation. For minors, privacy and age-appropriate safety require explicit review. Licensing, compensation, author eligibility and publishing policies remain open.
 
 Measure time-to-publish, reviewer effort, component reuse, reproducibility and contributor retention before scaling. No quantified productivity claim.
+
+## Engineering asset contribution — 2026-12-08
+Community contributors may reuse or generate CAD/3D assets, attach terminals, controls and simulation behavior, and provide educational metadata and verification evidence. AI assists conversion and implementation; human review and asset-level licensing remain mandatory. See [3D engineering investigation](../investigations/open-source-3d-engineering.md).
